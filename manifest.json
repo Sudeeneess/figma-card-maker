@@ -1,0 +1,1 @@
+{"name":"Card Maker","id":"1570261205123456789","api":"1.0.0","main":"code.js","ui":"ui.html","editorType":["figma"],"documentAccess":"dynamic-page","networkAccess":{"allowedDomains":["https://cdnjs.cloudflare.com"],"reasoning":"Optional PDF import using PDF.js."}}
